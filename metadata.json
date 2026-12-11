@@ -1,0 +1,8 @@
+{
+  "name": "Feedback Summarizer",
+  "description": "AI-Powered Feedback Intelligence System that analyzes customer feedback responses with Google Gemini to extract sentiment, themes, weaknesses, and actionable recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
